@@ -195,7 +195,7 @@ autostream-agent/
 | Knowledge Base | Local JSON file |
 | State Management | LangGraph `StateGraph` with TypedDict |
 
-> **Note on LLM choice:** ---
+> 
 
 > **Note on LLM Choice:** While the specification lists GPT-4o-mini, Gemini 1.5 Flash, 
 > and Claude 3 Haiku, these services currently require a paid balance or have regional 
